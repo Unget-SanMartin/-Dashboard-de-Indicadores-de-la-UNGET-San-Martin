@@ -1,18 +1,18 @@
 ﻿{
-    "actualizado":  "20/11/2026",
-    "fecha_hora":  "2026-11-20T08:13:52",
+    "actualizado":  "15/12/2026",
+    "fecha_hora":  "2026-12-15T11:52:24",
     "fuentes":  [
                     {
                         "fuente":  "HISMINSA",
-                        "corte":  "20/11/2026"
+                        "corte":  "10/12/2026"
                     },
                     {
                         "fuente":  "PN",
-                        "corte":  "16/11/2026"
+                        "corte":  "14/12/2026"
                     },
                     {
                         "fuente":  "CNV",
-                        "corte":  "16/11/2026"
+                        "corte":  "14/12/2026"
                     }
                 ]
 }
